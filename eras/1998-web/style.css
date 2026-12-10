@@ -1,0 +1,35 @@
+/* 1998 · WEB DISCADA */
+#academy .stage{background:#008080 repeating-linear-gradient(45deg,#007878 0 2px,#008080 2px 6px);font-family:Tahoma,Verdana,sans-serif}
+.nav98{width:min(940px,96vw);height:min(calc(100svh - 70px),760px);display:flex;flex-direction:column;background:#c0c0c0;padding:3px;box-shadow:inset -1px -1px 0 #808080,inset 1px 1px 0 #dfdfdf;color:#000}
+.tool{display:flex;align-items:center;gap:4px;padding:4px;font-size:13px}
+.tool span{display:grid;justify-items:center;padding:2px 8px;gap:1px}
+.tool span i{width:22px;height:18px;background:linear-gradient(#ffe680,#d4a000);border-radius:3px;border:1px solid #806000}
+.globe{margin-left:auto;width:40px;height:34px;background:#000;display:grid;place-items:center;overflow:hidden}
+.globe i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#9cf,#06c 60%,#003);box-shadow:0 0 8px #69f}
+.globe[data-on="1"] i{animation:pulse .6s ease-in-out infinite alternate}
+@keyframes pulse{to{transform:scale(.7);filter:hue-rotate(60deg)}}
+.addr{display:flex;align-items:center;gap:6px;padding:2px 6px 5px;font-size:13px}
+.addr div{flex:1;background:#fff;padding:2px 6px;font-family:"Courier New",monospace;white-space:nowrap;overflow:hidden}
+.page{flex:1;min-height:0;overflow:auto;margin:0 2px;background:#000014;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ff0 1px,transparent 1.5px);background-size:46px 46px,73px 73px;background-position:0 0,20px 30px;color:#fff;font-family:"Times New Roman",Times,serif;font-size:17px}
+.wrap98{max-width:720px;margin:0 auto;padding:18px 16px 30px;text-align:center}
+.wordart{margin:0;font:900 clamp(30px,5.4vw,52px)/1.05 "Comic Sans MS","Comic Neue",cursive;background:linear-gradient(90deg,#f00,#f90,#ff0,#0f0,#0ff,#00f,#f0f);-webkit-background-clip:text;background-clip:text;color:transparent;transform:skewY(-3deg);filter:drop-shadow(3px 3px 0 #444)}
+.marq{overflow:hidden;white-space:nowrap;margin:14px 0;background:#000080;border:2px ridge #fff;color:#ff0;font-family:"Comic Sans MS",cursive;padding:3px 0}
+.marq span{display:inline-block;padding-left:100%;animation:marq 14s linear infinite}
+@keyframes marq{to{transform:translateX(-100%)}}
+.uc{height:22px;background:repeating-linear-gradient(-45deg,#ffd400 0 14px,#000 14px 28px);color:#000;font:700 13px/22px Arial;margin:10px 0}
+.uc b{background:#ffd400;padding:0 8px}
+table.t98{width:100%;border:3px outset #c0c0c0;background:#000040;border-collapse:separate;border-spacing:4px;text-align:left;margin-top:12px}
+.t98 td{border:2px inset #c0c0c0;padding:10px;vertical-align:top}
+.t98 h3{margin:0 0 6px;color:#0ff;font:700 20px "Comic Sans MS",cursive}
+.t98 p{margin:0 0 8px;line-height:1.45}
+.t98 a{color:#ff0}
+.me98{width:120px;text-align:center;font-size:14px;color:#ff0}
+.me98 img{width:96px;height:96px;image-rendering:pixelated;border:3px ridge #c0c0c0;display:block;margin:0 auto 6px}
+.hr98{height:6px;border:0;margin:16px 0;background:linear-gradient(90deg,#f0f,#0ff,#ff0,#f0f)}
+.counter{display:inline-flex;gap:2px;font-family:"Courier New",monospace;font-weight:700;margin-top:10px}
+.counter i{font-style:normal;background:#000;color:#0f0;border:1px solid #555;padding:0 4px}
+.stat98{display:flex;align-items:center;gap:8px;padding:3px 4px 1px;font-size:13px}
+.stat98 div:first-child{flex:1;white-space:nowrap;overflow:hidden}
+.pb98{width:140px;height:14px;padding:1px}
+.pb98 div{height:100%;width:100%;background:#000080}
+@media(max-width:640px){.tool span:nth-child(n+4){display:none}.me98{display:none}.t98 td{padding:8px}.page{font-size:16px}}

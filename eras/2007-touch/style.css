@@ -1,0 +1,43 @@
+/* 2007 · TELA TOUCH */
+#startup .stage{background:radial-gradient(ellipse at 50% 30%,#6c7a8c,#2c3440 70%),#2c3440;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff}
+#startup .stage::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 1px,transparent 1px 3px)}
+.scene07{position:absolute;inset:0;display:grid;grid-template-columns:auto minmax(0,440px);align-items:center;justify-content:center;gap:clamp(24px,6vw,90px);padding:60px 4vw 30px}
+.phone{position:relative;width:min(280px,64vw);aspect-ratio:9/18.5;max-height:calc(100svh - 110px);border-radius:42px;background:linear-gradient(145deg,#3a3a3a,#050505 45%,#1a1a1a);padding:52px 14px 70px;box-shadow:0 0 0 2px #888,0 0 0 4px #222,0 30px 60px rgba(0,0,0,.6)}
+.phone::after{content:"";position:absolute;inset:0;border-radius:42px;background:linear-gradient(115deg,rgba(255,255,255,.22) 0 30%,transparent 30.5%);pointer-events:none}
+.phone .spk{position:absolute;top:24px;left:50%;width:56px;height:6px;margin-left:-28px;border-radius:4px;background:#222;box-shadow:inset 0 1px 2px #000}
+.phone .home{position:absolute;bottom:14px;left:50%;width:46px;height:46px;margin-left:-23px;border-radius:50%;background:linear-gradient(#111,#2a2a2a);box-shadow:inset 0 1px 2px #000,0 1px 0 #555}
+.phone .home::after{content:"";position:absolute;inset:15px;border:2px solid #777;border-radius:4px}
+.scr{position:relative;width:100%;height:100%;overflow:hidden;background:#000;border-radius:2px}
+.lock,.homes,.app{position:absolute;inset:0}
+.lock{background:radial-gradient(circle at 50% 120%,#3a6db5,#0b1a33 70%);display:flex;flex-direction:column;justify-content:space-between}
+.lock .tm{background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.35));text-align:center;padding:12px 0 10px;border-bottom:1px solid rgba(255,255,255,.2)}
+.lock .tm b{display:block;font-size:44px;font-weight:200;line-height:1}
+.lock .tm small{font-size:12px}
+.slide{margin:0 10px 14px;padding:6px;border-radius:10px;background:linear-gradient(rgba(0,0,0,.7),rgba(30,30,30,.7));border:1px solid rgba(255,255,255,.2);position:relative;height:46px}
+.slide i{position:absolute;left:6px;top:6px;width:52px;height:32px;border-radius:7px;background:linear-gradient(#fff,#bbb);box-shadow:inset 0 -1px 0 #888}
+.slide i::after{content:"›";position:absolute;inset:0;color:#555;font-size:26px;line-height:30px;text-align:center;font-style:normal}
+.slide span{position:absolute;left:66px;right:6px;top:0;line-height:44px;font-size:14px;text-align:center;background:linear-gradient(90deg,#666 0 40%,#fff 50%,#666 60%) 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 2.2s linear infinite}
+@keyframes shine{from{background-position:100% 0}to{background-position:-50% 0}}
+.homes{background:linear-gradient(#1b2b45,#0a0f1a);display:grid;grid-template-columns:repeat(3,1fr);align-content:start;gap:16px 6px;padding:18px 8px;opacity:0;visibility:hidden}
+.ico{display:grid;justify-items:center;gap:3px;font-size:10px;text-shadow:0 1px 2px #000}
+.ico i{width:46px;height:46px;border-radius:11px;position:relative;box-shadow:0 2px 4px rgba(0,0,0,.6)}
+.ico i::after{content:"";position:absolute;inset:0 0 50%;border-radius:11px 11px 50% 50%/11px 11px 14px 14px;background:linear-gradient(rgba(255,255,255,.65),rgba(255,255,255,.1))}
+.ico.tree i{background:linear-gradient(#5fd35a,#1b8a2a)}
+.ico.tree i::before{content:"";position:absolute;left:50%;top:9px;margin-left:-11px;width:22px;height:20px;background:#fff;clip-path:polygon(50% 0,100% 70%,62% 70%,62% 100%,38% 100%,38% 70%,0 70%)}
+.app{background:#dfe3ea;color:#000;opacity:0;visibility:hidden;display:flex;flex-direction:column}
+.app .nb{background:linear-gradient(#b0bccd,#6d84a2 50%,#5f789a);color:#fff;text-align:center;font-weight:700;font-size:15px;padding:9px 0;text-shadow:0 -1px 0 #3b4b61;border-bottom:1px solid #2d3a4b}
+.app .ab{padding:10px;overflow:auto;flex:1}
+.app h4{margin:2px 4px 2px;font-size:13px;color:#4c566c;text-shadow:0 1px 0 #fff;font-weight:700}
+.grp{background:#fff;border:1px solid #a9abae;border-radius:9px;margin-bottom:10px;font-size:12px}
+.grp div{padding:8px 10px;border-top:1px solid #d8d8d8;display:flex;justify-content:space-between;gap:6px}
+.grp div:first-child{border:0}
+.grp div::after{content:"›";color:#999;font-size:16px;line-height:1}
+.grp p{margin:0;padding:9px 10px;line-height:1.4}
+.tap{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:radial-gradient(rgba(255,255,255,.75),rgba(255,255,255,.15));border:2px solid rgba(255,255,255,.8);left:0;top:0;opacity:0;visibility:hidden;z-index:5;pointer-events:none}
+.web2 h2{margin:0;font:700 clamp(46px,7vw,84px)/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.04em;background:linear-gradient(#fff 45%,#b9c6d6 55%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;position:relative}
+.web2 .refl{transform:scaleY(-1);opacity:.18;-webkit-mask:linear-gradient(transparent 40%,#000);mask:linear-gradient(transparent 40%,#000);margin-top:-6px;height:.55em;overflow:hidden;font:700 clamp(46px,7vw,84px)/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.04em}
+.web2 .tag{display:inline-block;margin:6px 0 14px;padding:6px 14px;border-radius:999px;font-weight:700;font-size:14px;color:#1d3a10;background:linear-gradient(#d6ff9a,#8fd63c 50%,#74c21e 51%,#a6e45c);border:1px solid #5a9a15;box-shadow:inset 0 1px 0 #fff}
+.web2 p{font-size:17px;line-height:1.5;margin:0 0 14px;color:#e8edf3;max-width:44ch}
+.burst{position:absolute;right:-6px;top:-34px;width:84px;height:84px;display:grid;place-items:center;text-align:center;font:700 13px/1.1 "Helvetica Neue",Arial;color:#7a2300;background:radial-gradient(#ffe46b,#ffb300);clip-path:polygon(50% 0,61% 15%,79% 8%,80% 27%,98% 30%,88% 47%,100% 62%,82% 69%,84% 88%,65% 84%,53% 100%,41% 85%,22% 92%,20% 73%,2% 68%,12% 52%,0 36%,18% 29%,17% 10%,36% 15%);transform:rotate(12deg)}
+.web2{position:relative}
+@media(max-width:820px){.scene07{grid-template-columns:1fr;justify-items:center}.web2{display:none}}

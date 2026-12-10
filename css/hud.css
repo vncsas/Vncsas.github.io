@@ -1,0 +1,22 @@
+/* HUD fixo: contador de ano (muda de estilo por época) e trilho de navegação */
+.hud{position:fixed;top:14px;right:14px;z-index:60;display:flex;align-items:center;gap:10px;padding:6px 12px 6px 10px;pointer-events:none;transition:background .4s,color .4s,border-radius .4s}
+.hud b{font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.hud span{font-size:13px;opacity:.85}
+body[data-era="0"] .hud{font-family:VT323,monospace;color:#5dff8a;background:#000;border:1px solid #1d7a3a}
+body[data-era="0"] .hud b,body[data-era="1"] .hud b{font-size:32px}
+body[data-era="1"] .hud{font-family:VT323,monospace;color:#ffff55;background:#0000aa;border:3px double #55ffff}
+body[data-era="2"] .hud{font-family:Silkscreen,monospace;color:#000;background:#fff;border:2px solid #000;box-shadow:3px 3px 0 #000}
+body[data-era="3"] .hud{font-family:Tahoma,Verdana,sans-serif;color:#000;background:#c0c0c0;border:2px outset #fff}
+body[data-era="4"] .hud{font-family:"Comic Sans MS","Comic Neue",cursive;color:#ffff00;background:#000;border:3px ridge #ff00ff}
+body[data-era="5"] .hud{font-family:Tahoma,Verdana,sans-serif;color:#fff;background:linear-gradient(#3b8cf5,#0a4fd1);border-radius:10px;border:1px solid #0839a8;box-shadow:inset 0 1px 0 #9cc6ff}
+body[data-era="6"] .hud{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;background:linear-gradient(#5a5a5a,#111 50%,#000);border-radius:8px;border:1px solid #000;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+body[data-era="7"] .hud{font-family:"Open Sans",sans-serif;font-weight:300;color:#fff;background:#0078d7}
+body[data-era="8"] .hud{font-family:Inter,system-ui;color:#fff;background:rgba(255,255,255,.18);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.4);border-radius:999px}
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;display:grid;gap:12px}
+.rail a{display:block;width:12px;height:12px;border-radius:50%;border:2px solid #fff;mix-blend-mode:difference;position:relative}
+.rail a.on{background:#fff}
+/* o rótulo só aparece no hover da bolinha; pointer-events:none para ele não
+   cobrir (invisível) os ícones das épocas que ficam à esquerda do trilho */
+.rail a span{position:absolute;right:22px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:13px;opacity:0;transition:opacity .2s;color:#fff;pointer-events:none}
+.rail a:hover span,.rail a:focus-visible span{opacity:1}
+@media(max-width:760px){.rail{display:none}.hud{top:8px;right:8px}.hud b{font-size:20px!important}}

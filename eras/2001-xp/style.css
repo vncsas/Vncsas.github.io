@@ -1,0 +1,79 @@
+/* 2001 · JANELAS AZUIS */
+#stack .stage{background:#3a7fd8;font-family:Tahoma,"Segoe UI",Verdana,sans-serif;color:#000}
+.xpwall{position:absolute;inset:0;width:100%;height:100%}
+.cloud{display:none}
+.xpbar{position:absolute;left:0;right:0;bottom:0;height:38px;background:linear-gradient(#3f8cf3,#245edb 10%,#1f55cf 85%,#1941a5);display:flex;align-items:center;z-index:20;box-shadow:inset 0 1px 0 #8ab8ff}
+.xpstart{height:100%;display:flex;align-items:center;gap:6px;padding:0 22px 0 12px;border-radius:0 12px 12px 0;background:linear-gradient(#5eb95a,#3c9c38 40%,#2f8a2b);color:#fff;font:italic 700 18px Tahoma,sans-serif;text-shadow:1px 1px 1px #1a4d18;box-shadow:inset 0 1px 0 #a6e6a2}
+.tray{margin-left:auto;height:100%;display:flex;align-items:center;padding:0 14px;background:linear-gradient(#1290e8,#0f7ad7);border-left:1px solid #0a4fb0;color:#fff;font-size:13px;gap:10px}
+.tray i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#ffd400 60%,#c98d00)}
+.balloon{position:absolute;right:16px;bottom:50px;width:min(300px,86vw);background:#ffffe1;border:1px solid #000;border-radius:8px;padding:10px 12px;font-size:13px;z-index:22;box-shadow:2px 3px 6px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform-origin:90% 100%}
+.balloon::after{content:"";position:absolute;right:38px;bottom:-12px;border:12px solid transparent;border-top-color:#ffffe1;border-bottom:0;filter:drop-shadow(0 1px 0 #000)}
+.balloon b{display:flex;align-items:center;gap:6px;margin-bottom:2px}
+.balloon b::before{content:"i";width:16px;height:16px;border-radius:50%;background:#2a6fe0;color:#fff;font:italic 700 12px/16px Georgia,serif;text-align:center}
+.xpwin{border-radius:9px 9px 3px 3px;background:#ece9d8;border:3px solid #0831d9;border-top:0;box-shadow:0 18px 50px rgba(0,30,90,.45);overflow:hidden}
+.xp-t{display:flex;align-items:center;justify-content:space-between;padding:6px 6px 6px 12px;background:linear-gradient(#3d95ff,#0a5ce8 18%,#0453e0 60%,#0a46c9);color:#fff;font-weight:700;font-size:15px;text-shadow:1px 1px #0a1f6b}
+.xp-t div{display:flex;gap:3px}
+.xp-t i{width:22px;height:22px;border-radius:4px;border:1px solid #fff;background:linear-gradient(#5fa3ff,#1f62e5);font-style:normal;text-align:center;line-height:20px;font-size:13px}
+.xp-t i:last-child{background:linear-gradient(#f07d5c,#c3330c)}
+#w3{width:min(820px,94vw)}
+.xpwin .xp-t,.xpstart,.xpm-h b{font-family:"Trebuchet MS","Segoe UI",Tahoma,sans-serif}
+.xpicons{position:absolute;left:12px;top:14px;display:grid;gap:14px;z-index:3}
+.xpi{display:grid;justify-items:center;gap:4px;width:84px;color:#fff;font-size:12px;text-align:center;text-shadow:1px 1px 2px #000;text-decoration:none;cursor:default}
+.xpi svg{width:40px;height:40px;filter:drop-shadow(1px 2px 1px rgba(0,0,0,.35))}
+.xpi:focus-visible span,.xpi:hover span{background:#316ac5}
+.xpm{position:absolute;left:0;bottom:38px;width:min(400px,96vw);border-radius:8px 8px 0 0;overflow:hidden;z-index:30;box-shadow:2px 0 10px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .15s,transform .15s,visibility .15s;border:1px solid #1d4fb8;background:#fff}
+.xpm.open{opacity:1;visibility:visible;transform:none}
+.xpm-h{display:flex;align-items:center;gap:10px;padding:8px 10px;background:linear-gradient(#2d6fe0,#1d56c8 60%,#2a63d4);color:#fff;font-size:17px;text-shadow:1px 1px 1px #0a2a6b}
+.xpm-h img{width:46px;height:46px;border-radius:4px;border:2px solid #fff;object-fit:cover;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.xpm-b{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid #f39a2a}
+.xpm-b ul{list-style:none;margin:0;padding:6px 0}
+.xpm-b ul+ul{background:#d3e5fa;border-left:1px solid #95bdee}
+.xpm-b li{padding:7px 10px;font-size:13px;display:flex;align-items:center;gap:8px;cursor:default}
+.xpm-b li i{width:22px;height:22px;border-radius:4px;flex:none}
+.xpm-b li b{display:block;font-size:13px}
+.xpm-b li small{display:block;color:#666;font-size:11px}
+.xpm-b li:hover,.xpm-b li:focus-visible{background:#316ac5;color:#fff;outline:none}
+.xpm-b li:hover small{color:#dfe9ff}
+.xpm-f{display:flex;justify-content:flex-end;gap:14px;padding:7px 10px;background:linear-gradient(#2d6fe0,#1d56c8);color:#fff;font-size:12px}
+.xpm-f span{display:flex;align-items:center;gap:5px;cursor:default}
+.xpm-f i{width:20px;height:20px;border-radius:4px;background:linear-gradient(#f9a03c,#d9600c);border:1px solid #fff}
+.xpm-f span+span i{background:linear-gradient(#f06b4a,#c3330c)}
+.xpstart{cursor:default}
+.xpstart:hover{filter:brightness(1.1)}
+.xpdlg{width:min(380px,92vw)}
+.xpdlg .xp-b{display:block;background:#ece9d8;padding:14px;font-size:13px;max-height:none}
+.xpdlg ul{margin:6px 0 0;padding-left:18px}
+.xpdlg li{margin:3px 0}
+@media(max-width:640px){.xpicons{display:none}}
+.xp-b{display:grid;grid-template-columns:190px 1fr;max-height:calc(100svh - 150px);overflow:auto}
+.xp-side{background:linear-gradient(#7ba2e7,#6375d6);padding:14px}
+.xp-side div{background:#fff;border-radius:6px 6px 0 0;overflow:hidden;font-size:13px}
+.xp-side b{display:block;background:linear-gradient(90deg,#fff,#c6d3f7);color:#0c32a3;padding:6px 10px}
+.xp-side p{margin:0;padding:8px 10px;background:#d6dff7;color:#0c32a3}
+.xp-main{background:#fff;padding:18px clamp(14px,3vw,24px)}
+.xp-main h2{margin:0 0 2px;font-size:clamp(22px,3.4vw,30px);color:#0c32a3;line-height:1.1}
+.xp-main h3{font-size:14px;margin:14px 0 8px;color:#333}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{padding:5px 13px;border-radius:999px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(#7dc1ff,#1f7be8 50%,#0d5cc8 51%,#3a8df0);border:1px solid #0a4fb0;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 2px 4px rgba(0,0,0,.2);text-shadow:0 1px 0 rgba(0,0,0,.3)}
+.chips.g span{background:linear-gradient(#a8e88a,#4fb12a 50%,#3a9a18 51%,#6ac844);border-color:#2e7a12}
+.chips.o span{background:linear-gradient(#ffd08a,#f0951c 50%,#df7b06 51%,#f5ab3c);border-color:#b25f00}
+.copy{position:absolute;left:50%;top:44%;width:min(400px,92vw);transform:translate(-50%,-50%);z-index:25;opacity:0;visibility:hidden}
+.copy .xp-b{display:block;background:#ece9d8;padding:16px;font-size:13px}
+.fly{position:relative;height:56px;margin-bottom:10px}
+.fly .fold{position:absolute;top:10px;width:44px;height:34px;background:linear-gradient(#ffe38a,#e8b830);border-radius:3px 3px 4px 4px;box-shadow:inset 0 2px 0 #fff3c4}
+.fly .fold::before{content:"";position:absolute;top:-6px;left:0;width:18px;height:8px;background:#e8b830;border-radius:3px 3px 0 0}
+.fly .paper{position:absolute;left:36px;top:12px;width:20px;height:26px;background:#fff;border:1px solid #888;animation:fly 1.4s ease-in-out infinite}
+.fly .paper::after{content:"";position:absolute;inset:5px 4px auto;height:9px;background:repeating-linear-gradient(#2a6fe0 0 1px,transparent 1px 3px)}
+@keyframes fly{0%{transform:translate(0,0) rotate(0);opacity:0}15%{opacity:1}50%{transform:translate(min(140px,26vw),-26px) rotate(160deg)}85%{opacity:1}100%{transform:translate(min(280px,54vw),0) rotate(360deg);opacity:0}}
+.fname{position:relative;height:20px}
+.fname span{position:absolute;left:0;top:0;white-space:nowrap;opacity:0;visibility:hidden}
+.xpprog{height:16px;margin-top:8px;border:1px solid #888;border-radius:3px;background:#fff;padding:2px}
+.xpprog div{height:100%;width:0;background:repeating-linear-gradient(90deg,#3fd23a 0 8px,transparent 8px 10px)}
+.boot{background:#000;color:#fff;font-family:Tahoma,sans-serif}
+.boot h4{margin:0;font:italic 700 clamp(36px,6vw,58px)/1 Tahoma,sans-serif;letter-spacing:-.02em}
+.boot h4 small{display:block;font:400 15px Tahoma,sans-serif;font-style:normal;color:#ccc;margin-top:8px;text-align:right}
+.loader{width:150px;height:16px;margin:46px auto 0;border:2px solid #b2b2b2;border-radius:5px;padding:2px;overflow:hidden;position:relative}
+.loader i{position:absolute;top:2px;width:9px;height:8px;border-radius:2px;background:linear-gradient(#a7c7ff,#2a5cdd);animation:load 2s linear infinite}
+.loader i:nth-child(2){animation-delay:.15s}.loader i:nth-child(3){animation-delay:.3s}
+@keyframes load{from{left:-30px}to{left:160px}}
+@media(max-width:640px){.xp-b{grid-template-columns:1fr}.xp-side{display:none}.chips span{font-size:13px;padding:4px 10px}}

@@ -1,0 +1,16 @@
+/* 1977 · TERMINAL */
+#terminal .stage{background:#000}
+.crt{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at center,#062a12 0%,#010d05 70%,#000 100%);transform-origin:center}
+.crt::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,rgba(0,0,0,.35) 0 2px,transparent 2px 4px);pointer-events:none;z-index:2}
+.crt::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 180px 40px #000;pointer-events:none;z-index:3;animation:flick 6s infinite}
+@keyframes flick{0%,100%{opacity:1}48%{opacity:.92}50%{opacity:1}}
+.term{position:relative;z-index:1;width:min(860px,92vw);font-family:VT323,monospace;color:#5dff8a;text-shadow:0 0 6px rgba(93,255,138,.8),0 0 22px rgba(93,255,138,.35);font-size:clamp(20px,2.4vw,26px);line-height:1.35}
+.term .p{color:#b8ffcc}
+.term .big{font-size:clamp(64px,13vw,150px);line-height:.9;margin:.15em 0 .1em;color:#7dffa2}
+.term .role{font-size:clamp(24px,3.4vw,38px)}
+.cur{display:inline-block;width:.6em;height:1em;background:#5dff8a;vertical-align:-.12em;animation:blink 1s steps(1) infinite;box-shadow:0 0 10px #5dff8a}
+@keyframes blink{50%{opacity:0}}
+.hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:4;font-family:VT323,monospace;color:#5dff8a;font-size:22px;text-shadow:0 0 8px #5dff8a;opacity:0;transition:opacity .6s;white-space:nowrap}
+.hint.show{opacity:1;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+.crt-line{position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1px;background:#d8ffe4;box-shadow:0 0 30px 8px #5dff8a;opacity:0;z-index:5;pointer-events:none}

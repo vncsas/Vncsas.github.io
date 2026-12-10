@@ -1,0 +1,20 @@
+/* 1984 · 1 BIT */
+#sobre .stage{background-color:#fff;background-image:conic-gradient(#000 25%,#fff 0 50%,#000 0 75%,#fff 0);background-size:4px 4px;font-family:"Pixelify Sans",monospace;color:#000}
+.menubar{position:absolute;top:0;left:0;right:0;height:30px;background:#fff;border-bottom:2px solid #000;display:flex;gap:22px;align-items:center;padding:0 16px;font-family:Silkscreen,monospace;font-size:14px;z-index:5}
+.menubar i{width:16px;height:16px;border:2px solid #000;border-radius:3px}
+.icon1{cursor:default;position:absolute;right:60px;display:grid;justify-items:center;gap:4px;width:84px;z-index:4}
+.icon1 svg{width:40px;height:40px}
+.icon1 b{font:400 12px/1.2 Silkscreen,monospace;background:#fff;padding:1px 4px;text-align:center}
+.icon1[data-on="1"] svg{filter:invert(1)}.icon1[data-on="1"] b{background:#000;color:#fff}
+.mac-win{width:min(760px,94vw);max-height:calc(100svh - 110px);overflow:auto;background:#fff;border:2px solid #000;box-shadow:6px 6px 0 #000}
+.mac-title{position:sticky;top:0;height:26px;border-bottom:2px solid #000;background:#fff repeating-linear-gradient(#000 0 2px,#fff 2px 4px) content-box;padding:5px 4px;display:flex;justify-content:center}
+.mac-title b{background:#fff;padding:0 10px;font:400 13px/16px Silkscreen,monospace}
+.mac-title s{position:absolute;left:10px;top:5px;width:16px;height:16px;background:#fff;border:2px solid #000}
+.mac-body{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:22px 24px}
+.mac-body h2{font:700 clamp(24px,3.6vw,36px)/1.05 Silkscreen,monospace;margin:0 0 12px}
+.mac-body p{margin:0 0 10px;font-size:17px;line-height:1.5;max-width:60ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.facts span{border:2px solid #000;padding:2px 8px;font-size:14px}
+.pix{width:130px;height:130px;image-rendering:pixelated;border:2px solid #000}
+.zr{position:absolute;inset:0;border:2px dotted #000;opacity:0;pointer-events:none}
+@media(max-width:640px){.mac-body{grid-template-columns:1fr;padding:16px}.pix{width:80px}.icon1{display:none}.mac-body p{font-size:15px}}
