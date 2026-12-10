@@ -6,8 +6,8 @@
  */
 export const ERAS = [
   { folder: '1977-terminal' },
-  { folder: '1981-dos' },
   { folder: '1984-mac-1bit' },
+  { folder: '1989-dos' },
   { folder: '1995-win95' },
   { folder: '1998-web' },
   { folder: '2001-xp' },

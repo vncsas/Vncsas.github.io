@@ -99,7 +99,7 @@ export default /* html */ `
     <article class="mw wm" id="mEpocas" data-app="Finder" hidden style="left:30%;top:120px">
       <div class="mtb" data-drag><div class="tl"><button data-close aria-label="Fechar"></button><i></i><i></i></div><span class="nav">‹ ›</span><span style="margin-left:6px">Épocas</span></div>
       <div class="mmain"><div class="eg">
-        <a href="#terminal"><i class="m0">&gt;_</i>1977</a><a href="#educacao"><i class="mD"></i>1981</a><a href="#sobre"><i class="m1"></i>1984</a><a href="#experiencia"><i class="m2"></i>1995</a>
+        <a href="#terminal"><i class="m0">&gt;_</i>1977</a><a href="#sobre"><i class="m1"></i>1984</a><a href="#educacao"><i class="mD"></i>1989</a><a href="#experiencia"><i class="m2"></i>1995</a>
         <a href="#academy"><i class="mW"></i>1998</a><a href="#stack"><i class="m3"></i>2001</a><a href="#startup"><i class="mT"></i>2007</a><a href="#projetos"><i class="m4"><b></b><b></b><b></b><b></b></i>2013</a>
       </div></div>
     </article>

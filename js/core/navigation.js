@@ -8,7 +8,7 @@ import { pins } from './scene.js';
 
 /** Fração da cena (0 a 1) onde o conteúdo de cada época já apareceu */
 const CONTENT_POINT = {
-  educacao: 0.92, sobre: 0.95, experiencia: 0.82, academy: 0.95,
+  educacao: 0.99, sobre: 0.95, experiencia: 0.82, academy: 0.95,
   stack: 0.97, startup: 0.96, projetos: 0.5, contato: 0.99,
 };
 

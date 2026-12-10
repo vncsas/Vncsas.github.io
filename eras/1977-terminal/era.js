@@ -7,11 +7,12 @@ import { $, reduceMotion } from '../../js/core/dom.js';
 import { createScene } from '../../js/core/scene.js';
 
 const LINES = [
-  { cls: 'p', t: 'vinicius@marilia:~$ whoami' },
+  // prompt "$" como nos shells Unix dos anos 70 (o formato usuario@host:~$ só veio nos anos 90)
+  { cls: 'p', t: '$ whoami' },
   { cls: 'big', t: 'Vinícius' },
-  { cls: 'p', t: 'vinicius@marilia:~$ cat funcao.txt' },
-  { cls: 'role', t: 'Desenvolvedor back-end — TypeScript, Node.js e arquitetura de software' },
-  { cls: 'p', t: 'vinicius@marilia:~$ ' },
+  { cls: 'p', t: '$ cat funcao.txt' },
+  { cls: 'role', t: 'Desenvolvedor back-end — TypeScript, Node.js, arquitetura de software e inteligência artificial' },
+  { cls: 'p', t: '$ ' },
 ];
 
 const cursor = () => Object.assign(document.createElement('span'), { className: 'cur' });
